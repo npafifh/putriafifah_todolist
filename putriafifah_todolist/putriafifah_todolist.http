@@ -1,0 +1,6 @@
+@putriafifah_todolist_HostAddress = http://localhost:5046
+
+GET {{putriafifah_todolist_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
